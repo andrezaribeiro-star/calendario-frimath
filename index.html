@@ -1,0 +1,827 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2821
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red109\green109\blue109;\red24\green24\blue24;\red70\green137\blue204;
+\red193\green193\blue193;\red140\green211\blue254;\red194\green126\blue101;\red202\green202\blue202;\red205\green173\blue106;
+\red167\green197\blue152;\red89\green138\blue67;\red212\green214\blue154;\red183\green111\blue179;\red66\green179\blue255;
+\red67\green192\blue160;}
+{\*\expandedcolortbl;;\cssrgb\c50196\c50196\c50196;\cssrgb\c12157\c12157\c12157;\cssrgb\c33725\c61176\c83922;
+\cssrgb\c80000\c80000\c80000;\cssrgb\c61176\c86275\c99608;\cssrgb\c80784\c56863\c47059;\cssrgb\c83137\c83137\c83137;\cssrgb\c84314\c72941\c49020;
+\cssrgb\c70980\c80784\c65882;\cssrgb\c41569\c60000\c33333;\cssrgb\c86275\c86275\c66667;\cssrgb\c77255\c52549\c75294;\cssrgb\c30980\c75686\c100000;
+\cssrgb\c30588\c78824\c69020;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!\cf4 \strokec4 doctype\cf5 \strokec5  \cf6 \strokec6 html\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cf2 \cb3 \strokec2 <\cf4 \strokec4 html\cf5 \strokec5  \cf6 \strokec6 lang\cf5 \strokec5 =\cf7 \strokec7 "pt-BR"\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cf2 \cb3 \strokec2 <\cf4 \strokec4 head\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3   \cf2 \strokec2 <\cf4 \strokec4 meta\cf5 \strokec5  \cf6 \strokec6 charset\cf5 \strokec5 =\cf7 \strokec7 "utf-8"\cf5 \strokec5  \cf2 \strokec2 />\cf5 \cb1 \strokec5 \
+\cb3   \cf2 \strokec2 <\cf4 \strokec4 meta\cf5 \strokec5  \cf6 \strokec6 name\cf5 \strokec5 =\cf7 \strokec7 "viewport"\cf5 \strokec5  \cf6 \strokec6 content\cf5 \strokec5 =\cf7 \strokec7 "width=device-width, initial-scale=1"\cf5 \strokec5  \cf2 \strokec2 />\cf5 \cb1 \strokec5 \
+\cb3   \cf2 \strokec2 <\cf4 \strokec4 title\cf2 \strokec2 >\cf5 \strokec5 Calend\'e1rio de Eventos 2026 \'97 Frimath\cf2 \strokec2 </\cf4 \strokec4 title\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\
+\cb3   \cf2 \strokec2 <\cf4 \strokec4 style\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf8 \cb3 \strokec8     \cf9 \strokec9 :root\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 --bg\cf8 \strokec8 :\cf7 \strokec7 #ffffff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 --text\cf8 \strokec8 :\cf7 \strokec7 #0f172a\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 --muted\cf8 \strokec8 :\cf7 \strokec7 #64748b\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 --border\cf8 \strokec8 :\cf7 \strokec7 #e6e8ef\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 --chip\cf8 \strokec8 :\cf7 \strokec7 #f8fafc\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 --radius\cf8 \strokec8 :\cf10 \strokec10 14px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf6 \strokec6 --nat\cf8 \strokec8 :\cf7 \strokec7 #f57c00\cf8 \strokec8 ; \cf11 \strokec11 /* Nacional */\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 --int\cf8 \strokec8 :\cf7 \strokec7 #2563eb\cf8 \strokec8 ; \cf11 \strokec11 /* Internacional */\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf11 \strokec11 /* Relev\'e2ncia */\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 --rel-low\cf8 \strokec8 :\cf7 \strokec7 #16a34a\cf8 \strokec8 ;   \cf11 \strokec11 /* Baixa */\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 --rel-med\cf8 \strokec8 :\cf7 \strokec7 #f59e0b\cf8 \strokec8 ;   \cf11 \strokec11 /* M\'e9dia */\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 --rel-high\cf8 \strokec8 :\cf7 \strokec7 #ef4444\cf8 \strokec8 ;  \cf11 \strokec11 /* Alta */\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf4 \strokec4 *\cf8 \strokec8 \{ \cf6 \strokec6 box-sizing\cf8 \strokec8 :\cf7 \strokec7 border-box\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 body\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 margin\cf8 \strokec8 :\cf10 \strokec10 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --bg\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --text\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-family\cf8 \strokec8 : \cf7 \strokec7 ui-sans-serif\cf8 \strokec8 , \cf7 \strokec7 system-ui\cf8 \strokec8 , -apple-system, Segoe UI, Roboto, \cf7 \strokec7 Arial\cf8 \strokec8 , \cf7 \strokec7 "Helvetica Neue"\cf8 \strokec8 , \cf7 \strokec7 Helvetica\cf8 \strokec8 , \cf7 \strokec7 "Noto Sans"\cf8 \strokec8 , \cf7 \strokec7 sans-serif\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf9 \strokec9 header\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 justify-content\cf8 \strokec8 :\cf7 \strokec7 space-between\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 16px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 24px\cf8 \strokec8  \cf10 \strokec10 28px\cf8 \strokec8  \cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .brand\cf8 \strokec8 \{ \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 flex\cf8 \strokec8 ; \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ; \cf6 \strokec6 min-width\cf8 \strokec8 :\cf10 \strokec10 240px\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .brand\cf8 \strokec8  \cf9 \strokec9 img\cf8 \strokec8 \{ \cf6 \strokec6 height\cf8 \strokec8 :\cf10 \strokec10 110px\cf8 \strokec8 ; \cf6 \strokec6 width\cf8 \strokec8 :\cf7 \strokec7 auto\cf8 \strokec8 ; \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 block\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .title\cf8 \strokec8 \{ \cf6 \strokec6 text-align\cf8 \strokec8 :\cf7 \strokec7 right\cf8 \strokec8 ; \cf6 \strokec6 line-height\cf8 \strokec8 :\cf10 \strokec10 1.1\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .title\cf8 \strokec8  \cf9 \strokec9 h1\cf8 \strokec8 \{ \cf6 \strokec6 margin\cf8 \strokec8 :\cf10 \strokec10 0\cf8 \strokec8 ; \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 28px\cf8 \strokec8 ; \cf6 \strokec6 letter-spacing\cf8 \strokec8 :\cf10 \strokec10 .2px\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .title\cf8 \strokec8  \cf9 \strokec9 p\cf8 \strokec8 \{ \cf6 \strokec6 margin\cf8 \strokec8 :\cf10 \strokec10 6px\cf8 \strokec8  \cf10 \strokec10 0\cf8 \strokec8  \cf10 \strokec10 0\cf8 \strokec8 ; \cf6 \strokec6 color\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --muted\cf8 \strokec8 ); \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 13px\cf8 \strokec8 ; \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 700\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .legend-wrap\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 : \cf10 \strokec10 0\cf8 \strokec8  \cf10 \strokec10 28px\cf8 \strokec8  \cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 flex-wrap\cf8 \strokec8 :\cf7 \strokec7 wrap\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8  \cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 justify-content\cf8 \strokec8 :\cf7 \strokec7 space-between\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .legend\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 flex-wrap\cf8 \strokec8 :\cf7 \strokec7 wrap\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .pill\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 inline-flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 8px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 8px\cf8 \strokec8  \cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --border\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 999px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 :\cf7 \strokec7 #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 800\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --text\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .swatch\cf8 \strokec8 \{ \cf6 \strokec6 width\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8 ; \cf6 \strokec6 height\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8 ; \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 4px\cf8 \strokec8 ; \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 rgba\cf8 \strokec8 (\cf10 \strokec10 0\cf8 \strokec8 ,\cf10 \strokec10 0\cf8 \strokec8 ,\cf10 \strokec10 0\cf8 \strokec8 ,\cf10 \strokec10 .10\cf8 \strokec8 ); \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .swatch.nat\cf8 \strokec8 \{ \cf6 \strokec6 background\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --nat\cf8 \strokec8 ); \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .swatch.int\cf8 \strokec8 \{ \cf6 \strokec6 background\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --int\cf8 \strokec8 ); \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .hint\cf8 \strokec8 \{ \cf6 \strokec6 color\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --muted\cf8 \strokec8 ); \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8 ; \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 700\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf9 \strokec9 main\cf8 \strokec8 \{ \cf6 \strokec6 padding\cf8 \strokec8 : \cf10 \strokec10 0\cf8 \strokec8  \cf10 \strokec10 28px\cf8 \strokec8  \cf10 \strokec10 28px\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .months\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 grid\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 grid-template-columns\cf8 \strokec8 : \cf12 \strokec12 repeat\cf8 \strokec8 (\cf10 \strokec10 3\cf8 \strokec8 , \cf12 \strokec12 minmax\cf8 \strokec8 (\cf10 \strokec10 260px\cf8 \strokec8 , \cf10 \strokec10 1fr\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 16px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .month\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --border\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-radius\cf8 \strokec8 : \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --radius\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 overflow\cf8 \strokec8 :\cf7 \strokec7 hidden\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 :\cf7 \strokec7 #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .month-header\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8  \cf10 \strokec10 14px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-bottom\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --border\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 baseline\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 justify-content\cf8 \strokec8 :\cf7 \strokec7 space-between\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .month-header\cf8 \strokec8  \cf9 \strokec9 .name\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 900\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 14px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 letter-spacing\cf8 \strokec8 :\cf10 \strokec10 .4px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 text-transform\cf8 \strokec8 : \cf7 \strokec7 uppercase\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .month-header\cf8 \strokec8  \cf9 \strokec9 .year\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --muted\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 700\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .dow\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 grid\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 grid-template-columns\cf8 \strokec8 : \cf12 \strokec12 repeat\cf8 \strokec8 (\cf10 \strokec10 7\cf8 \strokec8 , \cf10 \strokec10 1fr\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 6px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8  \cf10 \strokec10 12px\cf8 \strokec8  \cf10 \strokec10 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --muted\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 11px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 800\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .dow\cf8 \strokec8  \cf9 \strokec9 div\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 text-align\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 6px\cf8 \strokec8  \cf10 \strokec10 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 : \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --chip\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .days\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 grid\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 grid-template-columns\cf8 \strokec8 : \cf12 \strokec12 repeat\cf8 \strokec8 (\cf10 \strokec10 7\cf8 \strokec8 , \cf10 \strokec10 1fr\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 6px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8  \cf10 \strokec10 12px\cf8 \strokec8  \cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .day\cf8 \strokec8 , \cf9 \strokec9 .empty\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 height\cf8 \strokec8 :\cf10 \strokec10 34px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --border\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 justify-content\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 900\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 :\cf7 \strokec7 #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 user-select\cf8 \strokec8 :\cf7 \strokec7 none\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 position\cf8 \strokec8 :\cf7 \strokec7 relative\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .empty\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 dashed\cf8 \strokec8  \cf7 \strokec7 #eef2f7\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf7 \strokec7 transparent\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .weekend\cf8 \strokec8 \{ \cf6 \strokec6 background\cf8 \strokec8 :\cf7 \strokec7 #fcfcfd\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf11 \strokec11 /* Eventos: cor por tipo */\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .event\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 cursor\cf8 \strokec8 :\cf7 \strokec7 pointer\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf7 \strokec7 #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-color\cf8 \strokec8 : \cf12 \strokec12 rgba\cf8 \strokec8 (\cf10 \strokec10 0\cf8 \strokec8 ,\cf10 \strokec10 0\cf8 \strokec8 ,\cf10 \strokec10 0\cf8 \strokec8 ,\cf10 \strokec10 .08\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .event.nat\cf8 \strokec8 \{ \cf6 \strokec6 background\cf8 \strokec8 : \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --nat\cf8 \strokec8 ) \cf4 \strokec4 !important\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .event.int\cf8 \strokec8 \{ \cf6 \strokec6 background\cf8 \strokec8 : \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --int\cf8 \strokec8 ) \cf4 \strokec4 !important\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .event:hover\cf8 \strokec8 \{ \cf6 \strokec6 filter\cf8 \strokec8 : \cf12 \strokec12 brightness\cf8 \strokec8 (\cf10 \strokec10 0.98\cf8 \strokec8 ); \cf6 \strokec6 transform\cf8 \strokec8 : \cf12 \strokec12 translateY\cf8 \strokec8 (\cf10 \strokec10 -1px\cf8 \strokec8 ); \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf11 \strokec11 /* Badge para m\'faltiplos eventos no mesmo dia (caso exista) */\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .badge\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 position\cf8 \strokec8 :\cf7 \strokec7 absolute\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 top\cf8 \strokec8 :\cf10 \strokec10 4px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 right\cf8 \strokec8 :\cf10 \strokec10 5px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 min-width\cf8 \strokec8 :\cf10 \strokec10 16px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 height\cf8 \strokec8 :\cf10 \strokec10 16px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 0\cf8 \strokec8  \cf10 \strokec10 5px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 999px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 :\cf7 \strokec7 #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 : \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --text\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 900\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 justify-content\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 rgba\cf8 \strokec8 (\cf10 \strokec10 0\cf8 \strokec8 ,\cf10 \strokec10 0\cf8 \strokec8 ,\cf10 \strokec10 0\cf8 \strokec8 ,\cf10 \strokec10 .12\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 line-height\cf8 \strokec8 :\cf10 \strokec10 1\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf11 \strokec11 /* Modal branco */\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .modal\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 position\cf8 \strokec8 :\cf7 \strokec7 fixed\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 inset\cf8 \strokec8 :\cf10 \strokec10 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 none\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 justify-content\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 18px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 : \cf12 \strokec12 rgba\cf8 \strokec8 (\cf10 \strokec10 15\cf8 \strokec8 , \cf10 \strokec10 23\cf8 \strokec8 , \cf10 \strokec10 42\cf8 \strokec8 , \cf10 \strokec10 .45\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 z-index\cf8 \strokec8 :\cf10 \strokec10 9999\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .modal\cf8 \strokec8 [\cf6 \strokec6 aria-hidden\cf8 \strokec8 =\cf7 \strokec7 "false"\cf8 \strokec8 ]\{ \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 flex\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .modal-card\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 width\cf8 \strokec8 :\cf12 \strokec12 min\cf8 \strokec8 (\cf10 \strokec10 640px\cf8 \strokec8 , \cf10 \strokec10 100%\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 :\cf7 \strokec7 #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --border\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 18px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 box-shadow\cf8 \strokec8 : \cf10 \strokec10 0\cf8 \strokec8  \cf10 \strokec10 18px\cf8 \strokec8  \cf10 \strokec10 45px\cf8 \strokec8  \cf12 \strokec12 rgba\cf8 \strokec8 (\cf10 \strokec10 15\cf8 \strokec8 , \cf10 \strokec10 23\cf8 \strokec8 , \cf10 \strokec10 42\cf8 \strokec8 , \cf10 \strokec10 .25\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 overflow\cf8 \strokec8 :\cf7 \strokec7 hidden\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .modal-head\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 flex-start\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 justify-content\cf8 \strokec8 :\cf7 \strokec7 space-between\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 14px\cf8 \strokec8  \cf10 \strokec10 16px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-bottom\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --border\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .modal-title\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 900\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 15px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 letter-spacing\cf8 \strokec8 :\cf10 \strokec10 .2px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 line-height\cf8 \strokec8 :\cf10 \strokec10 1.25\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .modal-sub\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 margin-top\cf8 \strokec8 :\cf10 \strokec10 4px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --muted\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 800\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .modal-close\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --border\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 :\cf7 \strokec7 #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 width\cf8 \strokec8 :\cf10 \strokec10 34px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 height\cf8 \strokec8 :\cf10 \strokec10 34px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 cursor\cf8 \strokec8 :\cf7 \strokec7 pointer\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 900\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --muted\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 flex\cf8 \strokec8 : \cf10 \strokec10 0\cf8 \strokec8  \cf10 \strokec10 0\cf8 \strokec8  \cf7 \strokec7 auto\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .modal-body\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 16px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --text\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 14px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 line-height\cf8 \strokec8 :\cf10 \strokec10 1.45\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .meta\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 grid\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .row\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --border\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 14px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 :\cf7 \strokec7 #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .label\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 11px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 900\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --muted\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 letter-spacing\cf8 \strokec8 :\cf10 \strokec10 .2px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 text-transform\cf8 \strokec8 :\cf7 \strokec7 uppercase\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 margin-bottom\cf8 \strokec8 :\cf10 \strokec10 6px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .value\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 14px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 800\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --text\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 line-height\cf8 \strokec8 :\cf10 \strokec10 1.35\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 word-break\cf8 \strokec8 :\cf7 \strokec7 break-word\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .value\cf8 \strokec8  \cf9 \strokec9 a\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf7 \strokec7 inherit\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 text-decoration\cf8 \strokec8 :\cf7 \strokec7 underline\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 text-underline-offset\cf8 \strokec8 : \cf10 \strokec10 2px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf11 \strokec11 /* Relev\'e2ncia (badge + seletor) */\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .rel-wrap\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 flex-wrap\cf8 \strokec8 :\cf7 \strokec7 wrap\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 margin-top\cf8 \strokec8 :\cf10 \strokec10 6px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .rel-badge\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 inline-flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 8px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 6px\cf8 \strokec8  \cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 999px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --border\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 900\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 :\cf7 \strokec7 #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .dot\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 width\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ; \cf6 \strokec6 height\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ; \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 4px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 inline-block\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .dot.low\cf8 \strokec8 \{ \cf6 \strokec6 background\cf8 \strokec8 : \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --rel-low\cf8 \strokec8 ); \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .dot.med\cf8 \strokec8 \{ \cf6 \strokec6 background\cf8 \strokec8 : \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --rel-med\cf8 \strokec8 ); \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .dot.high\cf8 \strokec8 \{ \cf6 \strokec6 background\cf8 \strokec8 : \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --rel-high\cf8 \strokec8 ); \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .rel-select\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --border\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 8px\cf8 \strokec8  \cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 800\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 :\cf7 \strokec7 #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --text\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 outline\cf8 \strokec8 :\cf7 \strokec7 none\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .type-tag\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 inline-flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 center\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 8px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 6px\cf8 \strokec8  \cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 999px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --border\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-size\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 900\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 :\cf7 \strokec7 #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 margin-top\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .type-dot\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 width\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ; \cf6 \strokec6 height\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ; \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 4px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 rgba\cf8 \strokec8 (\cf10 \strokec10 0\cf8 \strokec8 ,\cf10 \strokec10 0\cf8 \strokec8 ,\cf10 \strokec10 0\cf8 \strokec8 ,\cf10 \strokec10 .10\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .type-dot.nat\cf8 \strokec8 \{ \cf6 \strokec6 background\cf8 \strokec8 : \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --nat\cf8 \strokec8 ); \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .type-dot.int\cf8 \strokec8 \{ \cf6 \strokec6 background\cf8 \strokec8 : \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --int\cf8 \strokec8 ); \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .modal-footer\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8  \cf10 \strokec10 16px\cf8 \strokec8  \cf10 \strokec10 16px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 flex\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 justify-content\cf8 \strokec8 :\cf7 \strokec7 flex-end\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-top\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --border\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 :\cf7 \strokec7 #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf9 \strokec9 .btn\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border\cf8 \strokec8 :\cf10 \strokec10 1px\cf8 \strokec8  \cf7 \strokec7 solid\cf8 \strokec8  \cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --border\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 background\cf8 \strokec8 :\cf7 \strokec7 #fff\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 10px\cf8 \strokec8  \cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 border-radius\cf8 \strokec8 :\cf10 \strokec10 12px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 cursor\cf8 \strokec8 :\cf7 \strokec7 pointer\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 font-weight\cf8 \strokec8 :\cf10 \strokec10 900\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 color\cf8 \strokec8 :\cf12 \strokec12 var\cf8 \strokec8 (\cf6 \strokec6 --text\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf13 \strokec13 @media\cf8 \strokec8  (\cf6 \strokec6 max-width\cf8 \strokec8 :\cf10 \strokec10 980px\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf9 \strokec9 .months\cf8 \strokec8 \{ \cf6 \strokec6 grid-template-columns\cf8 \strokec8 : \cf12 \strokec12 repeat\cf8 \strokec8 (\cf10 \strokec10 2\cf8 \strokec8 , \cf12 \strokec12 minmax\cf8 \strokec8 (\cf10 \strokec10 260px\cf8 \strokec8 , \cf10 \strokec10 1fr\cf8 \strokec8 )); \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \cf13 \strokec13 @media\cf8 \strokec8  (\cf6 \strokec6 max-width\cf8 \strokec8 :\cf10 \strokec10 640px\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf9 \strokec9 header\cf8 \strokec8 \{ \cf6 \strokec6 flex-direction\cf8 \strokec8 :\cf7 \strokec7 column\cf8 \strokec8 ; \cf6 \strokec6 align-items\cf8 \strokec8 :\cf7 \strokec7 flex-start\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf9 \strokec9 .title\cf8 \strokec8 \{ \cf6 \strokec6 text-align\cf8 \strokec8 :\cf7 \strokec7 left\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf9 \strokec9 .months\cf8 \strokec8 \{ \cf6 \strokec6 grid-template-columns\cf8 \strokec8 : \cf10 \strokec10 1fr\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8     \cf13 \strokec13 @media\cf8 \strokec8  \cf7 \strokec7 print\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf9 \strokec9 header\cf8 \strokec8 \{ \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 14mm\cf8 \strokec8  \cf10 \strokec10 14mm\cf8 \strokec8  \cf10 \strokec10 6mm\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf9 \strokec9 main\cf8 \strokec8 \{ \cf6 \strokec6 padding\cf8 \strokec8 :\cf10 \strokec10 0\cf8 \strokec8  \cf10 \strokec10 14mm\cf8 \strokec8  \cf10 \strokec10 14mm\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf9 \strokec9 .months\cf8 \strokec8 \{ \cf6 \strokec6 gap\cf8 \strokec8 :\cf10 \strokec10 10mm\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf9 \strokec9 .month\cf8 \strokec8 \{ \cf6 \strokec6 break-inside\cf8 \strokec8 : \cf7 \strokec7 avoid\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf9 \strokec9 .brand\cf8 \strokec8  \cf9 \strokec9 img\cf8 \strokec8 \{ \cf6 \strokec6 height\cf8 \strokec8 :\cf10 \strokec10 56px\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf9 \strokec9 .event\cf8 \strokec8 \{ \cf6 \strokec6 -webkit-print-color-adjust\cf8 \strokec8 : \cf7 \strokec7 exact\cf8 \strokec8 ; print-color-adjust: \cf7 \strokec7 exact\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf9 \strokec9 .modal\cf8 \strokec8 \{ \cf6 \strokec6 display\cf8 \strokec8 :\cf7 \strokec7 none\cf8 \strokec8  \cf4 \strokec4 !important\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8   \cf2 \strokec2 </\cf4 \strokec4 style\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \cb3 \strokec2 </\cf4 \strokec4 head\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\
+\cf2 \cb3 \strokec2 <\cf4 \strokec4 body\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3   \cf2 \strokec2 <\cf4 \strokec4 header\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3     \cf2 \strokec2 <\cf4 \strokec4 div\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "brand"\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3       \cf2 \strokec2 <\cf4 \strokec4 img\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 src\cf5 \strokec5 =\cf7 \strokec7 "https://storage.googleapis.com/gtb-emailmkt/Frimath/Id/Logo_04%20(1).png"\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 alt\cf5 \strokec5 =\cf7 \strokec7 "Frimath"\cf5 \cb1 \strokec5 \
+\cb3       \cf2 \strokec2 />\cf5 \cb1 \strokec5 \
+\cb3     \cf2 \strokec2 </\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3     \cf2 \strokec2 <\cf4 \strokec4 div\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "title"\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3       \cf2 \strokec2 <\cf4 \strokec4 h1\cf2 \strokec2 >\cf5 \strokec5 Calend\'e1rio de Eventos 2026\cf2 \strokec2 </\cf4 \strokec4 h1\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3       \cf2 \strokec2 <\cf4 \strokec4 p\cf2 \strokec2 >\cf5 \strokec5 Nacionais e Internacionais\cf2 \strokec2 </\cf4 \strokec4 p\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3     \cf2 \strokec2 </\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3   \cf2 \strokec2 </\cf4 \strokec4 header\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\
+\cb3   \cf2 \strokec2 <\cf4 \strokec4 div\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "legend-wrap"\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3     \cf2 \strokec2 <\cf4 \strokec4 div\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "legend"\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3       \cf2 \strokec2 <\cf4 \strokec4 span\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "pill"\cf2 \strokec2 ><\cf4 \strokec4 span\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "swatch nat"\cf2 \strokec2 ></\cf4 \strokec4 span\cf2 \strokec2 >\cf5 \strokec5  Nacional\cf2 \strokec2 </\cf4 \strokec4 span\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3       \cf2 \strokec2 <\cf4 \strokec4 span\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "pill"\cf2 \strokec2 ><\cf4 \strokec4 span\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "swatch int"\cf2 \strokec2 ></\cf4 \strokec4 span\cf2 \strokec2 >\cf5 \strokec5  Internacional\cf2 \strokec2 </\cf4 \strokec4 span\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3     \cf2 \strokec2 </\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3     \cf2 \strokec2 <\cf4 \strokec4 div\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "hint"\cf2 \strokec2 >\cf5 \strokec5 Clique em um dia marcado para ver detalhes e definir relev\'e2ncia.\cf2 \strokec2 </\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3   \cf2 \strokec2 </\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\
+\cb3   \cf2 \strokec2 <\cf4 \strokec4 main\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3     \cf2 \strokec2 <\cf4 \strokec4 section\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "months"\cf5 \strokec5  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "months-2026"\cf2 \strokec2 ></\cf4 \strokec4 section\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3   \cf2 \strokec2 </\cf4 \strokec4 main\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\
+\cb3   \cf11 \strokec11 <!-- Popup branco -->\cf5 \cb1 \strokec5 \
+\cb3   \cf2 \strokec2 <\cf4 \strokec4 div\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "modal"\cf5 \strokec5  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "modal"\cf5 \strokec5  \cf6 \strokec6 aria-hidden\cf5 \strokec5 =\cf7 \strokec7 "true"\cf5 \strokec5  \cf6 \strokec6 role\cf5 \strokec5 =\cf7 \strokec7 "dialog"\cf5 \strokec5  \cf6 \strokec6 aria-modal\cf5 \strokec5 =\cf7 \strokec7 "true"\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3     \cf2 \strokec2 <\cf4 \strokec4 div\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "modal-card"\cf5 \strokec5  \cf6 \strokec6 role\cf5 \strokec5 =\cf7 \strokec7 "document"\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3       \cf2 \strokec2 <\cf4 \strokec4 div\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "modal-head"\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 <\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3           \cf2 \strokec2 <\cf4 \strokec4 div\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "modal-title"\cf5 \strokec5  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "modalTitle"\cf2 \strokec2 >\cf5 \strokec5 Evento\cf2 \strokec2 </\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3           \cf2 \strokec2 <\cf4 \strokec4 div\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "modal-sub"\cf5 \strokec5  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "modalSub"\cf2 \strokec2 ></\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 </\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 <\cf4 \strokec4 button\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "modal-close"\cf5 \strokec5  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "modalClose"\cf5 \strokec5  \cf6 \strokec6 type\cf5 \strokec5 =\cf7 \strokec7 "button"\cf5 \strokec5  \cf6 \strokec6 aria-label\cf5 \strokec5 =\cf7 \strokec7 "Fechar"\cf2 \strokec2 >\cf5 \strokec5 \uc0\u10005 \cf2 \strokec2 </\cf4 \strokec4 button\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3       \cf2 \strokec2 </\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3       \cf2 \strokec2 <\cf4 \strokec4 div\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "modal-body"\cf5 \strokec5  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "modalBody"\cf2 \strokec2 ></\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3       \cf2 \strokec2 <\cf4 \strokec4 div\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "modal-footer"\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 <\cf4 \strokec4 button\cf5 \strokec5  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "btn"\cf5 \strokec5  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "modalOk"\cf5 \strokec5  \cf6 \strokec6 type\cf5 \strokec5 =\cf7 \strokec7 "button"\cf2 \strokec2 >\cf5 \strokec5 Fechar\cf2 \strokec2 </\cf4 \strokec4 button\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3       \cf2 \strokec2 </\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3     \cf2 \strokec2 </\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cb3   \cf2 \strokec2 </\cf4 \strokec4 div\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\
+\cb3   \cf2 \strokec2 <\cf4 \strokec4 script\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf8 \cb3 \strokec8     (\cf4 \strokec4 function\cf8 \strokec8 ()\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 meses\cf8 \strokec8  = [\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf7 \strokec7 "Janeiro"\cf8 \strokec8 ,\cf7 \strokec7 "Fevereiro"\cf8 \strokec8 ,\cf7 \strokec7 "Mar\'e7o"\cf8 \strokec8 ,\cf7 \strokec7 "Abril"\cf8 \strokec8 ,\cf7 \strokec7 "Maio"\cf8 \strokec8 ,\cf7 \strokec7 "Junho"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf7 \strokec7 "Julho"\cf8 \strokec8 ,\cf7 \strokec7 "Agosto"\cf8 \strokec8 ,\cf7 \strokec7 "Setembro"\cf8 \strokec8 ,\cf7 \strokec7 "Outubro"\cf8 \strokec8 ,\cf7 \strokec7 "Novembro"\cf8 \strokec8 ,\cf7 \strokec7 "Dezembro"\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       ];\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 diasSemana\cf8 \strokec8  = [\cf7 \strokec7 "Seg"\cf8 \strokec8 ,\cf7 \strokec7 "Ter"\cf8 \strokec8 ,\cf7 \strokec7 "Qua"\cf8 \strokec8 ,\cf7 \strokec7 "Qui"\cf8 \strokec8 ,\cf7 \strokec7 "Sex"\cf8 \strokec8 ,\cf7 \strokec7 "S\'e1b"\cf8 \strokec8 ,\cf7 \strokec7 "Dom"\cf8 \strokec8 ];\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 ano\cf8 \strokec8  = \cf10 \strokec10 2026\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf11 \strokec11 // ===== MODAL =====\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 modal\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 getElementById\cf8 \strokec8 (\cf7 \strokec7 "modal"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 modalTitle\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 getElementById\cf8 \strokec8 (\cf7 \strokec7 "modalTitle"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 modalSub\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 getElementById\cf8 \strokec8 (\cf7 \strokec7 "modalSub"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 modalBody\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 getElementById\cf8 \strokec8 (\cf7 \strokec7 "modalBody"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 modalClose\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 getElementById\cf8 \strokec8 (\cf7 \strokec7 "modalClose"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 modalOk\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 getElementById\cf8 \strokec8 (\cf7 \strokec7 "modalOk"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 openModal\cf8 \strokec8 (\cf6 \strokec6 title\cf8 \strokec8 , \cf6 \strokec6 sub\cf8 \strokec8 , \cf6 \strokec6 html\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 modalTitle\cf8 \strokec8 .\cf6 \strokec6 textContent\cf8 \strokec8  = \cf6 \strokec6 title\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 modalSub\cf8 \strokec8 .\cf6 \strokec6 textContent\cf8 \strokec8  = \cf6 \strokec6 sub\cf8 \strokec8  || \cf7 \strokec7 ""\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 modalBody\cf8 \strokec8 .\cf6 \strokec6 innerHTML\cf8 \strokec8  = \cf6 \strokec6 html\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 modal\cf8 \strokec8 .\cf12 \strokec12 setAttribute\cf8 \strokec8 (\cf7 \strokec7 "aria-hidden"\cf8 \strokec8 , \cf7 \strokec7 "false"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 closeModal\cf8 \strokec8 ()\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 modal\cf8 \strokec8 .\cf12 \strokec12 setAttribute\cf8 \strokec8 (\cf7 \strokec7 "aria-hidden"\cf8 \strokec8 , \cf7 \strokec7 "true"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf14 \strokec14 modalClose\cf8 \strokec8 .\cf12 \strokec12 addEventListener\cf8 \strokec8 (\cf7 \strokec7 "click"\cf8 \strokec8 , \cf12 \strokec12 closeModal\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf14 \strokec14 modalOk\cf8 \strokec8 .\cf12 \strokec12 addEventListener\cf8 \strokec8 (\cf7 \strokec7 "click"\cf8 \strokec8 , \cf12 \strokec12 closeModal\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf14 \strokec14 modal\cf8 \strokec8 .\cf12 \strokec12 addEventListener\cf8 \strokec8 (\cf7 \strokec7 "click"\cf8 \strokec8 , (\cf6 \strokec6 e\cf8 \strokec8 ) \cf4 \strokec4 =>\cf8 \strokec8  \{ \cf13 \strokec13 if\cf8 \strokec8 (\cf6 \strokec6 e\cf8 \strokec8 .\cf6 \strokec6 target\cf8 \strokec8  === \cf14 \strokec14 modal\cf8 \strokec8 ) \cf12 \strokec12 closeModal\cf8 \strokec8 (); \});\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf6 \strokec6 window\cf8 \strokec8 .\cf12 \strokec12 addEventListener\cf8 \strokec8 (\cf7 \strokec7 "keydown"\cf8 \strokec8 , (\cf6 \strokec6 e\cf8 \strokec8 ) \cf4 \strokec4 =>\cf8 \strokec8  \{ \cf13 \strokec13 if\cf8 \strokec8 (\cf6 \strokec6 e\cf8 \strokec8 .\cf6 \strokec6 key\cf8 \strokec8  === \cf7 \strokec7 "Escape"\cf8 \strokec8 ) \cf12 \strokec12 closeModal\cf8 \strokec8 (); \});\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf11 \strokec11 // ===== HELPERS =====\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 pad2\cf8 \strokec8 (\cf6 \strokec6 n\cf8 \strokec8 )\{ \cf13 \strokec13 return\cf8 \strokec8  \cf15 \strokec15 String\cf8 \strokec8 (\cf6 \strokec6 n\cf8 \strokec8 ).\cf12 \strokec12 padStart\cf8 \strokec8 (\cf10 \strokec10 2\cf8 \strokec8 ,\cf7 \strokec7 "0"\cf8 \strokec8 ); \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 dateKey\cf8 \strokec8 (\cf6 \strokec6 y\cf8 \strokec8 ,\cf6 \strokec6 m\cf8 \strokec8 ,\cf6 \strokec6 d\cf8 \strokec8 )\{ \cf13 \strokec13 return\cf8 \strokec8  \cf7 \strokec7 `\cf4 \strokec4 $\{\cf6 \strokec6 y\cf4 \strokec4 \}\cf7 \strokec7 -\cf4 \strokec4 $\{\cf12 \strokec12 pad2\cf8 \strokec8 (\cf6 \strokec6 m\cf8 \strokec8 )\cf4 \strokec4 \}\cf7 \strokec7 -\cf4 \strokec4 $\{\cf12 \strokec12 pad2\cf8 \strokec8 (\cf6 \strokec6 d\cf8 \strokec8 )\cf4 \strokec4 \}\cf7 \strokec7 `\cf8 \strokec8 ; \} \cf11 \strokec11 // m:1-12\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 fmtBR\cf8 \strokec8 (\cf6 \strokec6 y\cf8 \strokec8 ,\cf6 \strokec6 m\cf8 \strokec8 ,\cf6 \strokec6 d\cf8 \strokec8 )\{ \cf13 \strokec13 return\cf8 \strokec8  \cf7 \strokec7 `\cf4 \strokec4 $\{\cf12 \strokec12 pad2\cf8 \strokec8 (\cf6 \strokec6 d\cf8 \strokec8 )\cf4 \strokec4 \}\cf7 \strokec7 /\cf4 \strokec4 $\{\cf12 \strokec12 pad2\cf8 \strokec8 (\cf6 \strokec6 m\cf8 \strokec8 )\cf4 \strokec4 \}\cf7 \strokec7 /\cf4 \strokec4 $\{\cf6 \strokec6 y\cf4 \strokec4 \}\cf7 \strokec7 `\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 daysInMonth\cf8 \strokec8 (\cf6 \strokec6 year\cf8 \strokec8 , \cf6 \strokec6 monthIndex\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 return\cf8 \strokec8  \cf4 \strokec4 new\cf8 \strokec8  \cf15 \strokec15 Date\cf8 \strokec8 (\cf6 \strokec6 year\cf8 \strokec8 , \cf6 \strokec6 monthIndex\cf8 \strokec8  + \cf10 \strokec10 1\cf8 \strokec8 , \cf10 \strokec10 0\cf8 \strokec8 ).\cf12 \strokec12 getDate\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 firstDayOffsetMonday\cf8 \strokec8 (\cf6 \strokec6 year\cf8 \strokec8 , \cf6 \strokec6 monthIndex\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 jsDay\cf8 \strokec8  = \cf4 \strokec4 new\cf8 \strokec8  \cf15 \strokec15 Date\cf8 \strokec8 (\cf6 \strokec6 year\cf8 \strokec8 , \cf6 \strokec6 monthIndex\cf8 \strokec8 , \cf10 \strokec10 1\cf8 \strokec8 ).\cf12 \strokec12 getDay\cf8 \strokec8 (); \cf11 \strokec11 // 0=Dom..6=S\'e1b\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 return\cf8 \strokec8  (\cf14 \strokec14 jsDay\cf8 \strokec8  + \cf10 \strokec10 6\cf8 \strokec8 ) % \cf10 \strokec10 7\cf8 \strokec8 ; \cf11 \strokec11 // 0=Seg..6=Dom\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 isWeekendByGridIndex\cf8 \strokec8 (\cf6 \strokec6 i\cf8 \strokec8 )\{ \cf13 \strokec13 return\cf8 \strokec8  \cf6 \strokec6 i\cf8 \strokec8  === \cf10 \strokec10 5\cf8 \strokec8  || \cf6 \strokec6 i\cf8 \strokec8  === \cf10 \strokec10 6\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf11 \strokec11 // ===== RELEV\'c2NCIA (persist\'eancia) =====\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 REL_KEY\cf8 \strokec8  = \cf7 \strokec7 "frimath_event_relevance_v1"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf11 \strokec11 // defaults: "med" para todos\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 loadRel\cf8 \strokec8 ()\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 try\cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf13 \strokec13 return\cf8 \strokec8  \cf6 \strokec6 JSON\cf8 \strokec8 .\cf12 \strokec12 parse\cf8 \strokec8 (\cf6 \strokec6 localStorage\cf8 \strokec8 .\cf12 \strokec12 getItem\cf8 \strokec8 (\cf14 \strokec14 REL_KEY\cf8 \strokec8 ) || \cf7 \strokec7 "\{\}"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \}\cf13 \strokec13 catch\cf8 \strokec8 (\cf6 \strokec6 e\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf13 \strokec13 return\cf8 \strokec8  \{\};\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 saveRel\cf8 \strokec8 (\cf6 \strokec6 obj\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf6 \strokec6 localStorage\cf8 \strokec8 .\cf12 \strokec12 setItem\cf8 \strokec8 (\cf14 \strokec14 REL_KEY\cf8 \strokec8 , \cf6 \strokec6 JSON\cf8 \strokec8 .\cf12 \strokec12 stringify\cf8 \strokec8 (\cf6 \strokec6 obj\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 relStore\cf8 \strokec8  = \cf12 \strokec12 loadRel\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 getRel\cf8 \strokec8 (\cf6 \strokec6 eventId\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 return\cf8 \strokec8  \cf14 \strokec14 relStore\cf8 \strokec8 [\cf6 \strokec6 eventId\cf8 \strokec8 ] || \cf7 \strokec7 "med"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 setRel\cf8 \strokec8 (\cf6 \strokec6 eventId\cf8 \strokec8 , \cf6 \strokec6 value\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 relStore\cf8 \strokec8 [\cf6 \strokec6 eventId\cf8 \strokec8 ] = \cf6 \strokec6 value\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf12 \strokec12 saveRel\cf8 \strokec8 (\cf14 \strokec14 relStore\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 relLabel\cf8 \strokec8 (\cf6 \strokec6 v\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 if\cf8 \strokec8 (\cf6 \strokec6 v\cf8 \strokec8  === \cf7 \strokec7 "low"\cf8 \strokec8 ) \cf13 \strokec13 return\cf8 \strokec8  \cf7 \strokec7 "Baixa"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 if\cf8 \strokec8 (\cf6 \strokec6 v\cf8 \strokec8  === \cf7 \strokec7 "high"\cf8 \strokec8 ) \cf13 \strokec13 return\cf8 \strokec8  \cf7 \strokec7 "Alta"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 return\cf8 \strokec8  \cf7 \strokec7 "M\'e9dia"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf11 \strokec11 // ===== DADOS DOS EVENTOS (2026) =====\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf11 \strokec11 // type: "nat" | "int"\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 events\cf8 \strokec8  = [\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 id:\cf7 \strokec7 "gulfood-2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 type:\cf7 \strokec7 "int"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 title:\cf7 \strokec7 "Gulfood Dubai 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 start:\cf7 \strokec7 "2026-01-26"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 end:\cf7 \strokec7 "2026-01-30"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 dateText:\cf7 \strokec7 "26 a 30 de janeiro de 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 location:\cf7 \strokec7 "Dubai World Trade Centre (DWTC) & Dubai Exhibition Centre \'96 Expo City Dubai (Emirados \'c1rabes)"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 site:\cf7 \strokec7 "https://www.gulfood.com/"\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \},\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 id:\cf7 \strokec7 "sre-2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 type:\cf7 \strokec7 "nat"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 title:\cf7 \strokec7 "Super Rio Expofood / ExpoSuper (SRE Trade Show)"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 start:\cf7 \strokec7 "2026-03-17"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 end:\cf7 \strokec7 "2026-03-19"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 dateText:\cf7 \strokec7 "17 a 19 de mar\'e7o de 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 location:\cf7 \strokec7 "Riocentro \'96 Rio de Janeiro, RJ, Brasil"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 site:\cf7 \strokec7 "https://sretradeshow.com.br/"\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \},\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 id:\cf7 \strokec7 "anuga-select-brazil-2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 type:\cf7 \strokec7 "nat"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 title:\cf7 \strokec7 "Anuga Select Brazil 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 start:\cf7 \strokec7 "2026-04-07"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 end:\cf7 \strokec7 "2026-04-09"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 dateText:\cf7 \strokec7 "7 a 9 de abril de 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 location:\cf7 \strokec7 "Distrito Anhembi \'96 S\'e3o Paulo, SP, Brasil"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 site:\cf7 \strokec7 "https://anuga-brazil.com.br/en/"\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \},\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 id:\cf7 \strokec7 "fispal-food-service-2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 type:\cf7 \strokec7 "nat"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 title:\cf7 \strokec7 "Fispal Food Service 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 start:\cf7 \strokec7 "2026-05-26"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 end:\cf7 \strokec7 "2026-05-29"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 dateText:\cf7 \strokec7 "26 a 29 de maio de 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 location:\cf7 \strokec7 "Distrito Anhembi \'96 S\'e3o Paulo, SP, Brasil"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 site:\cf7 \strokec7 "https://www.fispalfoodservice.com.br/"\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \},\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 id:\cf7 \strokec7 "apas-show-2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 type:\cf7 \strokec7 "nat"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 title:\cf7 \strokec7 "APAS SHOW 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 start:\cf7 \strokec7 "2026-05-18"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 end:\cf7 \strokec7 "2026-05-21"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 dateText:\cf7 \strokec7 "18 a 21 de maio de 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 location:\cf7 \strokec7 "Expo Center Norte \'96 S\'e3o Paulo, SP, Brasil"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 site:\cf7 \strokec7 "https://apasshow.com/"\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \},\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 id:\cf7 \strokec7 "plma-2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 type:\cf7 \strokec7 "int"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 title:\cf7 \strokec7 "World of Private Label \'96 PLMA 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 start:\cf7 \strokec7 "2026-05-19"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 end:\cf7 \strokec7 "2026-05-20"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 dateText:\cf7 \strokec7 "19 a 20 de maio de 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 location:\cf7 \strokec7 "RAI Amsterdam Convention Centre \'96 Amsterdam, Holanda"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 site:\cf7 \strokec7 "https://www.plmainternational.com/events/world-private-label-international-trade-show"\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \},\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 id:\cf7 \strokec7 "worldfood-moscow-2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 type:\cf7 \strokec7 "int"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 title:\cf7 \strokec7 "WorldFood Moscow 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 start:\cf7 \strokec7 "2026-09-15"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 end:\cf7 \strokec7 "2026-09-18"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 dateText:\cf7 \strokec7 "15 a 18 de setembro de 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 location:\cf7 \strokec7 "Crocus Expo International Exhibition Centre \'96 Moscou, R\'fassia"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 site:\cf7 \strokec7 "https://expoworldfood.com/"\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \},\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 id:\cf7 \strokec7 "espacio-food-service-2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 type:\cf7 \strokec7 "int"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 title:\cf7 \strokec7 "Espacio Food & Service 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 start:\cf7 \strokec7 "2026-09-29"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 end:\cf7 \strokec7 "2026-10-01"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 dateText:\cf7 \strokec7 "29 de setembro de 2026 a 01 de outubro de 2026"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 location:\cf7 \strokec7 "Espacio Riesco Convention & Event Center \'96 Santiago, Chile"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 site:\cf7 \strokec7 "https://www.espaciofoodservice.cl/"\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       ];\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf11 \strokec11 // ===== INDEXA\'c7\'c3O POR DIA =====\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf11 \strokec11 // dayMap[key] = [eventId, eventId...]\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 dayMap\cf8 \strokec8  = \cf15 \strokec15 Object\cf8 \strokec8 .\cf12 \strokec12 create\cf8 \strokec8 (\cf4 \strokec4 null\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 addEventRange\cf8 \strokec8 (\cf6 \strokec6 ev\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  [\cf14 \strokec14 sy\cf8 \strokec8 , \cf14 \strokec14 sm\cf8 \strokec8 , \cf14 \strokec14 sd\cf8 \strokec8 ] = \cf6 \strokec6 ev\cf8 \strokec8 .\cf6 \strokec6 start\cf8 \strokec8 .\cf12 \strokec12 split\cf8 \strokec8 (\cf7 \strokec7 "-"\cf8 \strokec8 ).\cf12 \strokec12 map\cf8 \strokec8 (\cf15 \strokec15 Number\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  [\cf14 \strokec14 ey\cf8 \strokec8 , \cf14 \strokec14 em\cf8 \strokec8 , \cf14 \strokec14 ed\cf8 \strokec8 ] = \cf6 \strokec6 ev\cf8 \strokec8 .\cf6 \strokec6 end\cf8 \strokec8 .\cf12 \strokec12 split\cf8 \strokec8 (\cf7 \strokec7 "-"\cf8 \strokec8 ).\cf12 \strokec12 map\cf8 \strokec8 (\cf15 \strokec15 Number\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 startDate\cf8 \strokec8  = \cf4 \strokec4 new\cf8 \strokec8  \cf15 \strokec15 Date\cf8 \strokec8 (\cf14 \strokec14 sy\cf8 \strokec8 , \cf14 \strokec14 sm\cf8 \strokec8 -\cf10 \strokec10 1\cf8 \strokec8 , \cf14 \strokec14 sd\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 endDate\cf8 \strokec8  = \cf4 \strokec4 new\cf8 \strokec8  \cf15 \strokec15 Date\cf8 \strokec8 (\cf14 \strokec14 ey\cf8 \strokec8 , \cf14 \strokec14 em\cf8 \strokec8 -\cf10 \strokec10 1\cf8 \strokec8 , \cf14 \strokec14 ed\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8         \cf13 \strokec13 for\cf8 \strokec8 (\cf4 \strokec4 let\cf8 \strokec8  \cf6 \strokec6 dt\cf8 \strokec8  = \cf4 \strokec4 new\cf8 \strokec8  \cf15 \strokec15 Date\cf8 \strokec8 (\cf14 \strokec14 startDate\cf8 \strokec8 ); \cf6 \strokec6 dt\cf8 \strokec8  <= \cf14 \strokec14 endDate\cf8 \strokec8 ; \cf6 \strokec6 dt\cf8 \strokec8 .\cf12 \strokec12 setDate\cf8 \strokec8 (\cf6 \strokec6 dt\cf8 \strokec8 .\cf12 \strokec12 getDate\cf8 \strokec8 ()+\cf10 \strokec10 1\cf8 \strokec8 ))\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 y\cf8 \strokec8  = \cf6 \strokec6 dt\cf8 \strokec8 .\cf12 \strokec12 getFullYear\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 m\cf8 \strokec8  = \cf6 \strokec6 dt\cf8 \strokec8 .\cf12 \strokec12 getMonth\cf8 \strokec8 ()+\cf10 \strokec10 1\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 d\cf8 \strokec8  = \cf6 \strokec6 dt\cf8 \strokec8 .\cf12 \strokec12 getDate\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 key\cf8 \strokec8  = \cf12 \strokec12 dateKey\cf8 \strokec8 (\cf14 \strokec14 y\cf8 \strokec8 ,\cf14 \strokec14 m\cf8 \strokec8 ,\cf14 \strokec14 d\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf13 \strokec13 if\cf8 \strokec8 (!\cf14 \strokec14 dayMap\cf8 \strokec8 [\cf14 \strokec14 key\cf8 \strokec8 ]) \cf14 \strokec14 dayMap\cf8 \strokec8 [\cf14 \strokec14 key\cf8 \strokec8 ] = [];\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 dayMap\cf8 \strokec8 [\cf14 \strokec14 key\cf8 \strokec8 ].\cf12 \strokec12 push\cf8 \strokec8 (\cf6 \strokec6 ev\cf8 \strokec8 .\cf6 \strokec6 id\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf14 \strokec14 events\cf8 \strokec8 .\cf12 \strokec12 forEach\cf8 \strokec8 (\cf12 \strokec12 addEventRange\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 byId\cf8 \strokec8  = \cf15 \strokec15 Object\cf8 \strokec8 .\cf12 \strokec12 fromEntries\cf8 \strokec8 (\cf14 \strokec14 events\cf8 \strokec8 .\cf12 \strokec12 map\cf8 \strokec8 (\cf6 \strokec6 e\cf8 \strokec8  \cf4 \strokec4 =>\cf8 \strokec8  [\cf6 \strokec6 e\cf8 \strokec8 .\cf6 \strokec6 id\cf8 \strokec8 , \cf6 \strokec6 e\cf8 \strokec8 ]));\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 dayClassFor\cf8 \strokec8 (\cf6 \strokec6 key\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 ids\cf8 \strokec8  = \cf14 \strokec14 dayMap\cf8 \strokec8 [\cf6 \strokec6 key\cf8 \strokec8 ];\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 if\cf8 \strokec8 (!\cf14 \strokec14 ids\cf8 \strokec8  || \cf14 \strokec14 ids\cf8 \strokec8 .\cf6 \strokec6 length\cf8 \strokec8  === \cf10 \strokec10 0\cf8 \strokec8 ) \cf13 \strokec13 return\cf8 \strokec8  \cf4 \strokec4 null\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 list\cf8 \strokec8  = \cf14 \strokec14 ids\cf8 \strokec8 .\cf12 \strokec12 map\cf8 \strokec8 (\cf6 \strokec6 id\cf8 \strokec8  \cf4 \strokec4 =>\cf8 \strokec8  \cf14 \strokec14 byId\cf8 \strokec8 [\cf6 \strokec6 id\cf8 \strokec8 ]);\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 hasNat\cf8 \strokec8  = \cf14 \strokec14 list\cf8 \strokec8 .\cf12 \strokec12 some\cf8 \strokec8 (\cf6 \strokec6 e\cf8 \strokec8  \cf4 \strokec4 =>\cf8 \strokec8  \cf6 \strokec6 e\cf8 \strokec8 .\cf6 \strokec6 type\cf8 \strokec8  === \cf7 \strokec7 "nat"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 hasInt\cf8 \strokec8  = \cf14 \strokec14 list\cf8 \strokec8 .\cf12 \strokec12 some\cf8 \strokec8 (\cf6 \strokec6 e\cf8 \strokec8  \cf4 \strokec4 =>\cf8 \strokec8  \cf6 \strokec6 e\cf8 \strokec8 .\cf6 \strokec6 type\cf8 \strokec8  === \cf7 \strokec7 "int"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 if\cf8 \strokec8 (\cf14 \strokec14 hasNat\cf8 \strokec8  && \cf14 \strokec14 hasInt\cf8 \strokec8 ) \cf13 \strokec13 return\cf8 \strokec8  \cf7 \strokec7 "mix"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 if\cf8 \strokec8 (\cf14 \strokec14 hasNat\cf8 \strokec8 ) \cf13 \strokec13 return\cf8 \strokec8  \cf7 \strokec7 "nat"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 return\cf8 \strokec8  \cf7 \strokec7 "int"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 typeLabel\cf8 \strokec8 (\cf6 \strokec6 t\cf8 \strokec8 )\{ \cf13 \strokec13 return\cf8 \strokec8  \cf6 \strokec6 t\cf8 \strokec8  === \cf7 \strokec7 "nat"\cf8 \strokec8  ? \cf7 \strokec7 "Nacional"\cf8 \strokec8  : \cf7 \strokec7 "Internacional"\cf8 \strokec8 ; \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 typeTagHtml\cf8 \strokec8 (\cf6 \strokec6 type\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 return\cf8 \strokec8  \cf7 \strokec7 `\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \cb3 \strokec7           <span class="type-tag">\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7             <span class="type-dot \cf4 \strokec4 $\{\cf6 \strokec6 type\cf4 \strokec4 \}\cf7 \strokec7 "></span>\cf4 \strokec4 $\{\cf12 \strokec12 typeLabel\cf8 \strokec8 (\cf6 \strokec6 type\cf8 \strokec8 )\cf4 \strokec4 \}\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7           </span>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7         `\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 relBadgeHtml\cf8 \strokec8 (\cf6 \strokec6 rel\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 cls\cf8 \strokec8  = \cf6 \strokec6 rel\cf8 \strokec8  === \cf7 \strokec7 "low"\cf8 \strokec8  ? \cf7 \strokec7 "low"\cf8 \strokec8  : (\cf6 \strokec6 rel\cf8 \strokec8  === \cf7 \strokec7 "high"\cf8 \strokec8  ? \cf7 \strokec7 "high"\cf8 \strokec8  : \cf7 \strokec7 "med"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 return\cf8 \strokec8  \cf7 \strokec7 `\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \cb3 \strokec7           <span class="rel-badge">\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7             <span class="dot \cf4 \strokec4 $\{\cf14 \strokec14 cls\cf4 \strokec4 \}\cf7 \strokec7 "></span>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7             Relev\'e2ncia: <strong>\cf4 \strokec4 $\{\cf12 \strokec12 relLabel\cf8 \strokec8 (\cf6 \strokec6 rel\cf8 \strokec8 )\cf4 \strokec4 \}\cf7 \strokec7 </strong>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7           </span>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7         `\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 eventCardHtml\cf8 \strokec8 (\cf6 \strokec6 ev\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 rel\cf8 \strokec8  = \cf12 \strokec12 getRel\cf8 \strokec8 (\cf6 \strokec6 ev\cf8 \strokec8 .\cf6 \strokec6 id\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 relDotCls\cf8 \strokec8  = \cf14 \strokec14 rel\cf8 \strokec8  === \cf7 \strokec7 "low"\cf8 \strokec8  ? \cf7 \strokec7 "low"\cf8 \strokec8  : (\cf14 \strokec14 rel\cf8 \strokec8  === \cf7 \strokec7 "high"\cf8 \strokec8  ? \cf7 \strokec7 "high"\cf8 \strokec8  : \cf7 \strokec7 "med"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 relText\cf8 \strokec8  = \cf12 \strokec12 relLabel\cf8 \strokec8 (\cf14 \strokec14 rel\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8         \cf13 \strokec13 return\cf8 \strokec8  \cf7 \strokec7 `\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \cb3 \strokec7           <div class="row">\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7             <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7               <div style="min-width:220px;">\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                 <div style="font-weight:900;font-size:15px;line-height:1.25;">\cf4 \strokec4 $\{\cf6 \strokec6 ev\cf8 \strokec8 .\cf6 \strokec6 title\cf4 \strokec4 \}\cf7 \strokec7 </div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                 \cf4 \strokec4 $\{\cf12 \strokec12 typeTagHtml\cf8 \strokec8 (\cf6 \strokec6 ev\cf8 \strokec8 .\cf6 \strokec6 type\cf8 \strokec8 )\cf4 \strokec4 \}\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7               </div>\cf5 \cb1 \strokec5 \
+\
+\cf7 \cb3 \strokec7               <div class="rel-wrap" style="justify-content:flex-end;">\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                 <span class="rel-badge" id="relBadge-\cf4 \strokec4 $\{\cf6 \strokec6 ev\cf8 \strokec8 .\cf6 \strokec6 id\cf4 \strokec4 \}\cf7 \strokec7 ">\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                   <span class="dot \cf4 \strokec4 $\{\cf14 \strokec14 relDotCls\cf4 \strokec4 \}\cf7 \strokec7 "></span>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                   Relev\'e2ncia: <strong>\cf4 \strokec4 $\{\cf14 \strokec14 relText\cf4 \strokec4 \}\cf7 \strokec7 </strong>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                 </span>\cf5 \cb1 \strokec5 \
+\
+\cf7 \cb3 \strokec7                 <select class="rel-select" data-event-id="\cf4 \strokec4 $\{\cf6 \strokec6 ev\cf8 \strokec8 .\cf6 \strokec6 id\cf4 \strokec4 \}\cf7 \strokec7 " aria-label="Alterar relev\'e2ncia">\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                   <option value="low" \cf4 \strokec4 $\{\cf14 \strokec14 rel\cf8 \strokec8 ===\cf7 \strokec7 "low"\cf8 \strokec8 ?\cf7 \strokec7 "selected"\cf8 \strokec8 :\cf7 \strokec7 ""\cf4 \strokec4 \}\cf7 \strokec7 >Baixa</option>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                   <option value="med" \cf4 \strokec4 $\{\cf14 \strokec14 rel\cf8 \strokec8 ===\cf7 \strokec7 "med"\cf8 \strokec8 ?\cf7 \strokec7 "selected"\cf8 \strokec8 :\cf7 \strokec7 ""\cf4 \strokec4 \}\cf7 \strokec7 >M\'e9dia</option>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                   <option value="high" \cf4 \strokec4 $\{\cf14 \strokec14 rel\cf8 \strokec8 ===\cf7 \strokec7 "high"\cf8 \strokec8 ?\cf7 \strokec7 "selected"\cf8 \strokec8 :\cf7 \strokec7 ""\cf4 \strokec4 \}\cf7 \strokec7 >Alta</option>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                 </select>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7               </div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7             </div>\cf5 \cb1 \strokec5 \
+\
+\cf7 \cb3 \strokec7             <div class="meta" style="margin-top:12px;">\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7               <div class="row" style="padding:10px;border-radius:12px;background:#fff;">\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                 <div class="label">Data</div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                 <div class="value">\cf4 \strokec4 $\{\cf6 \strokec6 ev\cf8 \strokec8 .\cf6 \strokec6 dateText\cf4 \strokec4 \}\cf7 \strokec7 </div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7               </div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7               <div class="row" style="padding:10px;border-radius:12px;background:#fff;">\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                 <div class="label">Local</div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                 <div class="value">\cf4 \strokec4 $\{\cf6 \strokec6 ev\cf8 \strokec8 .\cf6 \strokec6 location\cf4 \strokec4 \}\cf7 \strokec7 </div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7               </div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7               <div class="row" style="padding:10px;border-radius:12px;background:#fff;">\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                 <div class="label">Site oficial</div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7                 <div class="value"><a href="\cf4 \strokec4 $\{\cf6 \strokec6 ev\cf8 \strokec8 .\cf6 \strokec6 site\cf4 \strokec4 \}\cf7 \strokec7 " target="_blank" rel="noopener noreferrer">\cf4 \strokec4 $\{\cf6 \strokec6 ev\cf8 \strokec8 .\cf6 \strokec6 site\cf4 \strokec4 \}\cf7 \strokec7 </a></div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7               </div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7             </div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7           </div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7         `\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf4 \strokec4 function\cf8 \strokec8  \cf12 \strokec12 attachRelHandlers\cf8 \strokec8 ()\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 selects\cf8 \strokec8  = \cf14 \strokec14 modalBody\cf8 \strokec8 .\cf12 \strokec12 querySelectorAll\cf8 \strokec8 (\cf7 \strokec7 "select[data-event-id]"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 selects\cf8 \strokec8 .\cf12 \strokec12 forEach\cf8 \strokec8 (\cf6 \strokec6 sel\cf8 \strokec8  \cf4 \strokec4 =>\cf8 \strokec8  \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf6 \strokec6 sel\cf8 \strokec8 .\cf12 \strokec12 addEventListener\cf8 \strokec8 (\cf7 \strokec7 "change"\cf8 \strokec8 , () \cf4 \strokec4 =>\cf8 \strokec8  \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8             \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 id\cf8 \strokec8  = \cf6 \strokec6 sel\cf8 \strokec8 .\cf12 \strokec12 getAttribute\cf8 \strokec8 (\cf7 \strokec7 "data-event-id"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8             \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 val\cf8 \strokec8  = \cf6 \strokec6 sel\cf8 \strokec8 .\cf6 \strokec6 value\cf8 \strokec8 ; \cf11 \strokec11 // low | med | high\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8             \cf12 \strokec12 setRel\cf8 \strokec8 (\cf14 \strokec14 id\cf8 \strokec8 , \cf14 \strokec14 val\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8             \cf11 \strokec11 // Atualiza badge em tempo real\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8             \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 badge\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 getElementById\cf8 \strokec8 (\cf7 \strokec7 `relBadge-\cf4 \strokec4 $\{\cf14 \strokec14 id\cf4 \strokec4 \}\cf7 \strokec7 `\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8             \cf13 \strokec13 if\cf8 \strokec8 (!\cf14 \strokec14 badge\cf8 \strokec8 ) \cf13 \strokec13 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8             \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 dot\cf8 \strokec8  = \cf14 \strokec14 badge\cf8 \strokec8 .\cf12 \strokec12 querySelector\cf8 \strokec8 (\cf7 \strokec7 ".dot"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8             \cf14 \strokec14 dot\cf8 \strokec8 .\cf6 \strokec6 classList\cf8 \strokec8 .\cf12 \strokec12 remove\cf8 \strokec8 (\cf7 \strokec7 "low"\cf8 \strokec8 ,\cf7 \strokec7 "med"\cf8 \strokec8 ,\cf7 \strokec7 "high"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8             \cf14 \strokec14 dot\cf8 \strokec8 .\cf6 \strokec6 classList\cf8 \strokec8 .\cf12 \strokec12 add\cf8 \strokec8 (\cf14 \strokec14 val\cf8 \strokec8  === \cf7 \strokec7 "low"\cf8 \strokec8  ? \cf7 \strokec7 "low"\cf8 \strokec8  : (\cf14 \strokec14 val\cf8 \strokec8  === \cf7 \strokec7 "high"\cf8 \strokec8  ? \cf7 \strokec7 "high"\cf8 \strokec8  : \cf7 \strokec7 "med"\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8             \cf14 \strokec14 badge\cf8 \strokec8 .\cf6 \strokec6 innerHTML\cf8 \strokec8  = \cf7 \strokec7 `\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \cb3 \strokec7               <span class="dot \cf4 \strokec4 $\{\cf14 \strokec14 val\cf8 \strokec8  === \cf7 \strokec7 "low"\cf8 \strokec8  ? \cf7 \strokec7 "low"\cf8 \strokec8  : (\cf14 \strokec14 val\cf8 \strokec8  === \cf7 \strokec7 "high"\cf8 \strokec8  ? \cf7 \strokec7 "high"\cf8 \strokec8  : \cf7 \strokec7 "med"\cf8 \strokec8 )\cf4 \strokec4 \}\cf7 \strokec7 "></span>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7               Relev\'e2ncia: <strong>\cf4 \strokec4 $\{\cf12 \strokec12 relLabel\cf8 \strokec8 (\cf14 \strokec14 val\cf8 \strokec8 )\cf4 \strokec4 \}\cf7 \strokec7 </strong>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7             `\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf8 \cb3 \strokec8           \});\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \});\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf11 \strokec11 // ===== RENDER 2026 =====\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 monthsEl\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 getElementById\cf8 \strokec8 (\cf7 \strokec7 "months-2026"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8       \cf13 \strokec13 for\cf8 \strokec8 (\cf4 \strokec4 let\cf8 \strokec8  \cf6 \strokec6 mIdx\cf8 \strokec8  = \cf10 \strokec10 0\cf8 \strokec8 ; \cf6 \strokec6 mIdx\cf8 \strokec8  < \cf10 \strokec10 12\cf8 \strokec8 ; \cf6 \strokec6 mIdx\cf8 \strokec8 ++)\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 monthCard\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 createElement\cf8 \strokec8 (\cf7 \strokec7 "article"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 monthCard\cf8 \strokec8 .\cf6 \strokec6 className\cf8 \strokec8  = \cf7 \strokec7 "month"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 head\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 createElement\cf8 \strokec8 (\cf7 \strokec7 "div"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 head\cf8 \strokec8 .\cf6 \strokec6 className\cf8 \strokec8  = \cf7 \strokec7 "month-header"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 head\cf8 \strokec8 .\cf6 \strokec6 innerHTML\cf8 \strokec8  = \cf7 \strokec7 `\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \cb3 \strokec7           <div class="name">\cf4 \strokec4 $\{\cf14 \strokec14 meses\cf8 \strokec8 [\cf6 \strokec6 mIdx\cf8 \strokec8 ]\cf4 \strokec4 \}\cf7 \strokec7 </div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7           <div class="year">\cf4 \strokec4 $\{\cf14 \strokec14 ano\cf4 \strokec4 \}\cf7 \strokec7 </div>\cf5 \cb1 \strokec5 \
+\cf7 \cb3 \strokec7         `\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 dow\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 createElement\cf8 \strokec8 (\cf7 \strokec7 "div"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 dow\cf8 \strokec8 .\cf6 \strokec6 className\cf8 \strokec8  = \cf7 \strokec7 "dow"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 diasSemana\cf8 \strokec8 .\cf12 \strokec12 forEach\cf8 \strokec8 (\cf6 \strokec6 d\cf8 \strokec8  \cf4 \strokec4 =>\cf8 \strokec8  \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 el\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 createElement\cf8 \strokec8 (\cf7 \strokec7 "div"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 el\cf8 \strokec8 .\cf6 \strokec6 textContent\cf8 \strokec8  = \cf6 \strokec6 d\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 dow\cf8 \strokec8 .\cf12 \strokec12 appendChild\cf8 \strokec8 (\cf14 \strokec14 el\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \});\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 daysGrid\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 createElement\cf8 \strokec8 (\cf7 \strokec7 "div"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 daysGrid\cf8 \strokec8 .\cf6 \strokec6 className\cf8 \strokec8  = \cf7 \strokec7 "days"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 offset\cf8 \strokec8  = \cf12 \strokec12 firstDayOffsetMonday\cf8 \strokec8 (\cf14 \strokec14 ano\cf8 \strokec8 , \cf6 \strokec6 mIdx\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 totalDays\cf8 \strokec8  = \cf12 \strokec12 daysInMonth\cf8 \strokec8 (\cf14 \strokec14 ano\cf8 \strokec8 , \cf6 \strokec6 mIdx\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8         \cf13 \strokec13 for\cf8 \strokec8 (\cf4 \strokec4 let\cf8 \strokec8  \cf6 \strokec6 i\cf8 \strokec8 =\cf10 \strokec10 0\cf8 \strokec8 ;\cf6 \strokec6 i\cf8 \strokec8 <\cf14 \strokec14 offset\cf8 \strokec8 ;\cf6 \strokec6 i\cf8 \strokec8 ++)\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 e\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 createElement\cf8 \strokec8 (\cf7 \strokec7 "div"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 e\cf8 \strokec8 .\cf6 \strokec6 className\cf8 \strokec8  = \cf7 \strokec7 "empty"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 e\cf8 \strokec8 .\cf6 \strokec6 textContent\cf8 \strokec8  = \cf7 \strokec7 "."\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 daysGrid\cf8 \strokec8 .\cf12 \strokec12 appendChild\cf8 \strokec8 (\cf14 \strokec14 e\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8         \cf13 \strokec13 for\cf8 \strokec8 (\cf4 \strokec4 let\cf8 \strokec8  \cf6 \strokec6 d\cf8 \strokec8 =\cf10 \strokec10 1\cf8 \strokec8 ; \cf6 \strokec6 d\cf8 \strokec8 <=\cf14 \strokec14 totalDays\cf8 \strokec8 ; \cf6 \strokec6 d\cf8 \strokec8 ++)\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 cell\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 createElement\cf8 \strokec8 (\cf7 \strokec7 "div"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 cell\cf8 \strokec8 .\cf6 \strokec6 className\cf8 \strokec8  = \cf7 \strokec7 "day"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8           \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 gridIndex\cf8 \strokec8  = (\cf14 \strokec14 offset\cf8 \strokec8  + (\cf6 \strokec6 d\cf8 \strokec8 -\cf10 \strokec10 1\cf8 \strokec8 )) % \cf10 \strokec10 7\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf13 \strokec13 if\cf8 \strokec8 (\cf12 \strokec12 isWeekendByGridIndex\cf8 \strokec8 (\cf14 \strokec14 gridIndex\cf8 \strokec8 )) \cf14 \strokec14 cell\cf8 \strokec8 .\cf6 \strokec6 classList\cf8 \strokec8 .\cf12 \strokec12 add\cf8 \strokec8 (\cf7 \strokec7 "weekend"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8           \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 key\cf8 \strokec8  = \cf12 \strokec12 dateKey\cf8 \strokec8 (\cf14 \strokec14 ano\cf8 \strokec8 , \cf6 \strokec6 mIdx\cf8 \strokec8 +\cf10 \strokec10 1\cf8 \strokec8 , \cf6 \strokec6 d\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 ids\cf8 \strokec8  = \cf14 \strokec14 dayMap\cf8 \strokec8 [\cf14 \strokec14 key\cf8 \strokec8 ] || [];\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 cls\cf8 \strokec8  = \cf12 \strokec12 dayClassFor\cf8 \strokec8 (\cf14 \strokec14 key\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8           \cf13 \strokec13 if\cf8 \strokec8 (\cf14 \strokec14 cls\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8             \cf14 \strokec14 cell\cf8 \strokec8 .\cf6 \strokec6 classList\cf8 \strokec8 .\cf12 \strokec12 add\cf8 \strokec8 (\cf7 \strokec7 "event"\cf8 \strokec8 , \cf14 \strokec14 cls\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8             \cf11 \strokec11 // badge: quantidade de eventos no dia\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8             \cf13 \strokec13 if\cf8 \strokec8 (\cf14 \strokec14 ids\cf8 \strokec8 .\cf6 \strokec6 length\cf8 \strokec8  > \cf10 \strokec10 1\cf8 \strokec8 )\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8               \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 badge\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 createElement\cf8 \strokec8 (\cf7 \strokec7 "span"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8               \cf14 \strokec14 badge\cf8 \strokec8 .\cf6 \strokec6 className\cf8 \strokec8  = \cf7 \strokec7 "badge"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8               \cf14 \strokec14 badge\cf8 \strokec8 .\cf6 \strokec6 textContent\cf8 \strokec8  = \cf14 \strokec14 ids\cf8 \strokec8 .\cf6 \strokec6 length\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8               \cf14 \strokec14 cell\cf8 \strokec8 .\cf12 \strokec12 appendChild\cf8 \strokec8 (\cf14 \strokec14 badge\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8             \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8             \cf14 \strokec14 cell\cf8 \strokec8 .\cf12 \strokec12 addEventListener\cf8 \strokec8 (\cf7 \strokec7 "click"\cf8 \strokec8 , () \cf4 \strokec4 =>\cf8 \strokec8  \{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8               \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 dateTxt\cf8 \strokec8  = \cf12 \strokec12 fmtBR\cf8 \strokec8 (\cf14 \strokec14 ano\cf8 \strokec8 , \cf6 \strokec6 mIdx\cf8 \strokec8 +\cf10 \strokec10 1\cf8 \strokec8 , \cf6 \strokec6 d\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8               \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 list\cf8 \strokec8  = \cf14 \strokec14 ids\cf8 \strokec8 .\cf12 \strokec12 map\cf8 \strokec8 (\cf6 \strokec6 id\cf8 \strokec8  \cf4 \strokec4 =>\cf8 \strokec8  \cf14 \strokec14 byId\cf8 \strokec8 [\cf6 \strokec6 id\cf8 \strokec8 ]).\cf12 \strokec12 filter\cf8 \strokec8 (\cf15 \strokec15 Boolean\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8               \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 cards\cf8 \strokec8  = \cf14 \strokec14 list\cf8 \strokec8 .\cf12 \strokec12 map\cf8 \strokec8 (\cf6 \strokec6 ev\cf8 \strokec8  \cf4 \strokec4 =>\cf8 \strokec8  \cf12 \strokec12 eventCardHtml\cf8 \strokec8 (\cf6 \strokec6 ev\cf8 \strokec8 )).\cf12 \strokec12 join\cf8 \strokec8 (\cf7 \strokec7 "<div style='height:12px;'></div>"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8               \cf12 \strokec12 openModal\cf8 \strokec8 (\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8                 \cf7 \strokec7 `Eventos \'97 \cf4 \strokec4 $\{\cf14 \strokec14 dateTxt\cf4 \strokec4 \}\cf7 \strokec7 `\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8                 \cf7 \strokec7 `\cf4 \strokec4 $\{\cf14 \strokec14 meses\cf8 \strokec8 [\cf6 \strokec6 mIdx\cf8 \strokec8 ]\cf4 \strokec4 \}\cf7 \strokec7  \cf4 \strokec4 $\{\cf14 \strokec14 ano\cf4 \strokec4 \}\cf7 \strokec7  \'95 \cf4 \strokec4 $\{\cf14 \strokec14 list\cf8 \strokec8 .\cf6 \strokec6 length\cf4 \strokec4 \}\cf7 \strokec7  evento(s)`\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8                 \cf14 \strokec14 cards\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8               );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8               \cf11 \strokec11 // adiciona handlers do select dentro do modal\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8               \cf12 \strokec12 attachRelHandlers\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8             \});\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8           \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 num\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 createElement\cf8 \strokec8 (\cf7 \strokec7 "span"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 num\cf8 \strokec8 .\cf6 \strokec6 textContent\cf8 \strokec8  = \cf6 \strokec6 d\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 num\cf8 \strokec8 .\cf6 \strokec6 style\cf8 \strokec8 .\cf6 \strokec6 position\cf8 \strokec8  = \cf7 \strokec7 "relative"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 num\cf8 \strokec8 .\cf6 \strokec6 style\cf8 \strokec8 .\cf6 \strokec6 zIndex\cf8 \strokec8  = \cf7 \strokec7 "0"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 cell\cf8 \strokec8 .\cf12 \strokec12 insertBefore\cf8 \strokec8 (\cf14 \strokec14 num\cf8 \strokec8 , \cf14 \strokec14 cell\cf8 \strokec8 .\cf6 \strokec6 firstChild\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8           \cf14 \strokec14 daysGrid\cf8 \strokec8 .\cf12 \strokec12 appendChild\cf8 \strokec8 (\cf14 \strokec14 cell\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 remainder\cf8 \strokec8  = (\cf14 \strokec14 offset\cf8 \strokec8  + \cf14 \strokec14 totalDays\cf8 \strokec8 ) % \cf10 \strokec10 7\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 fill\cf8 \strokec8  = \cf14 \strokec14 remainder\cf8 \strokec8  === \cf10 \strokec10 0\cf8 \strokec8  ? \cf10 \strokec10 0\cf8 \strokec8  : (\cf10 \strokec10 7\cf8 \strokec8  - \cf14 \strokec14 remainder\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf13 \strokec13 for\cf8 \strokec8 (\cf4 \strokec4 let\cf8 \strokec8  \cf6 \strokec6 i\cf8 \strokec8 =\cf10 \strokec10 0\cf8 \strokec8 ;\cf6 \strokec6 i\cf8 \strokec8 <\cf14 \strokec14 fill\cf8 \strokec8 ;\cf6 \strokec6 i\cf8 \strokec8 ++)\{\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf4 \strokec4 const\cf8 \strokec8  \cf14 \strokec14 e\cf8 \strokec8  = \cf6 \strokec6 document\cf8 \strokec8 .\cf12 \strokec12 createElement\cf8 \strokec8 (\cf7 \strokec7 "div"\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 e\cf8 \strokec8 .\cf6 \strokec6 className\cf8 \strokec8  = \cf7 \strokec7 "empty"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 e\cf8 \strokec8 .\cf6 \strokec6 textContent\cf8 \strokec8  = \cf7 \strokec7 "."\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8           \cf14 \strokec14 daysGrid\cf8 \strokec8 .\cf12 \strokec12 appendChild\cf8 \strokec8 (\cf14 \strokec14 e\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \}\cf5 \cb1 \strokec5 \
+\
+\cf8 \cb3 \strokec8         \cf14 \strokec14 monthCard\cf8 \strokec8 .\cf12 \strokec12 appendChild\cf8 \strokec8 (\cf14 \strokec14 head\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 monthCard\cf8 \strokec8 .\cf12 \strokec12 appendChild\cf8 \strokec8 (\cf14 \strokec14 dow\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 monthCard\cf8 \strokec8 .\cf12 \strokec12 appendChild\cf8 \strokec8 (\cf14 \strokec14 daysGrid\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8         \cf14 \strokec14 monthsEl\cf8 \strokec8 .\cf12 \strokec12 appendChild\cf8 \strokec8 (\cf14 \strokec14 monthCard\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8       \}\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8     \})();\cf5 \cb1 \strokec5 \
+\cf8 \cb3 \strokec8   \cf2 \strokec2 </\cf4 \strokec4 script\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \cb3 \strokec2 </\cf4 \strokec4 body\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\cf2 \cb3 \strokec2 </\cf4 \strokec4 html\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\
+}
